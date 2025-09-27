@@ -1,0 +1,47 @@
+# Dependencies
+/.packages
+/.pub-cache/
+/.dart_tool/
+
+# Build files
+/build/
+*.log
+
+# Android
+/android/
+*.iml
+
+# iOS
+/ios/
+*.mode1v3
+*.xcuserstate
+*.xcscheme
+
+# macOS
+/macos/
+
+# Linux
+/linux/
+
+# Windows
+/windows/
+
+# Server
+/server/
+
+# Test
+/test/
+
+# Flutter plugins
+/flutter-plugins-dependencies/
+
+# Metadata
+/.metadata
+
+# IDE-specific
+/.idea/
+.vscode/
+
+# Other
+*.log
+*.bak
